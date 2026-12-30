@@ -81,6 +81,7 @@ Keep your business name, address and phone number consistent across the director
 - [llms.txt](https://llmstxt.org/) - Proposed file format for giving language models a concise guide to a website.
 - [Cloudflare AI Crawl Control](https://developers.cloudflare.com/ai-crawl-control/) - Cloudflare documentation for monitoring and controlling AI crawlers.
 - [Otterly.AI](https://otterly.ai/) - Tool for monitoring brand mentions and citations in AI search results.
+- [Staila AI Visibility Checker](https://staila.app/ai-visibility-checker?utm_source=github-thrillax&utm_medium=github&utm_campaign=staila) - Free check that shows which brands ChatGPT, Gemini and Claude name for five buyer questions.
 - [Thrillax Answer Engine Optimization for SaaS](https://www.thrillax.com/answer-engine-optimization-aeo-saas-guide/) - Thrillax guide to structuring SaaS content so AI tools can cite it.
 
 ## Analytics and GA4
